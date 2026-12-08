@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/suganya1703/leetsolution-repo/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/suganya1703/leetsolution-repo/tree/master/0283-move-zeroes) |
 | [0918-maximum-sum-circular-subarray](https://github.com/suganya1703/leetsolution-repo/tree/master/0918-maximum-sum-circular-subarray) |
+| [2256-minimum-average-difference](https://github.com/suganya1703/leetsolution-repo/tree/master/2256-minimum-average-difference) |
 ## Hash Table
 |  |
 | ------- |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/suganya1703/leetsolution-repo/tree/master/0238-product-of-array-except-self) |
+| [2256-minimum-average-difference](https://github.com/suganya1703/leetsolution-repo/tree/master/2256-minimum-average-difference) |
 ## Queue
 |  |
 | ------- |
