@@ -25,10 +25,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/suganya1703/leetsolution-repo/tree/master/0283-move-zeroes) |
 | [0918-maximum-sum-circular-subarray](https://github.com/suganya1703/leetsolution-repo/tree/master/0918-maximum-sum-circular-subarray) |
 | [2256-minimum-average-difference](https://github.com/suganya1703/leetsolution-repo/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/suganya1703/leetsolution-repo/tree/master/2295-replace-elements-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/suganya1703/leetsolution-repo/tree/master/0217-contains-duplicate) |
+| [2295-replace-elements-in-an-array](https://github.com/suganya1703/leetsolution-repo/tree/master/2295-replace-elements-in-an-array) |
 ## Sorting
 |  |
 | ------- |
@@ -156,4 +158,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/suganya1703/leetsolution-repo/tree/master/0175-combine-two-tables) |
+## Simulation
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/suganya1703/leetsolution-repo/tree/master/2295-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
