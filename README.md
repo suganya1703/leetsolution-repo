@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/suganya1703/leetsolution-repo/tree/master/0014-longest-common-prefix) |
 | [0212-word-search-ii](https://github.com/suganya1703/leetsolution-repo/tree/master/0212-word-search-ii) |
 | [0227-basic-calculator-ii](https://github.com/suganya1703/leetsolution-repo/tree/master/0227-basic-calculator-ii) |
+| [3983-subsequence-after-one-replacement](https://github.com/suganya1703/leetsolution-repo/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/suganya1703/leetsolution-repo/tree/master/0075-sort-colors) |
 | [0148-sort-list](https://github.com/suganya1703/leetsolution-repo/tree/master/0148-sort-list) |
 | [0283-move-zeroes](https://github.com/suganya1703/leetsolution-repo/tree/master/0283-move-zeroes) |
+| [3983-subsequence-after-one-replacement](https://github.com/suganya1703/leetsolution-repo/tree/master/3983-subsequence-after-one-replacement) |
 ## Divide and Conquer
 |  |
 | ------- |
