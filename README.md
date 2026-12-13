@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0212-word-search-ii](https://github.com/suganya1703/leetsolution-repo/tree/master/0212-word-search-ii) |
 | [0227-basic-calculator-ii](https://github.com/suganya1703/leetsolution-repo/tree/master/0227-basic-calculator-ii) |
 | [0344-reverse-string](https://github.com/suganya1703/leetsolution-repo/tree/master/0344-reverse-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/suganya1703/leetsolution-repo/tree/master/1844-replace-all-digits-with-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/suganya1703/leetsolution-repo/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
