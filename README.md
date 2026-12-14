@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/suganya1703/leetsolution-repo/tree/master/0040-combination-sum-ii) |
 | [0053-maximum-subarray](https://github.com/suganya1703/leetsolution-repo/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/suganya1703/leetsolution-repo/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/suganya1703/leetsolution-repo/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/suganya1703/leetsolution-repo/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/suganya1703/leetsolution-repo/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0212-word-search-ii](https://github.com/suganya1703/leetsolution-repo/tree/master/0212-word-search-ii) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/suganya1703/leetsolution-repo/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/suganya1703/leetsolution-repo/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/suganya1703/leetsolution-repo/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/suganya1703/leetsolution-repo/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/suganya1703/leetsolution-repo/tree/master/0148-sort-list) |
 | [0217-contains-duplicate](https://github.com/suganya1703/leetsolution-repo/tree/master/0217-contains-duplicate) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/suganya1703/leetsolution-repo/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -75,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/suganya1703/leetsolution-repo/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/suganya1703/leetsolution-repo/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/suganya1703/leetsolution-repo/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/suganya1703/leetsolution-repo/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/suganya1703/leetsolution-repo/tree/master/0148-sort-list) |
 | [0283-move-zeroes](https://github.com/suganya1703/leetsolution-repo/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/suganya1703/leetsolution-repo/tree/master/0344-reverse-string) |
