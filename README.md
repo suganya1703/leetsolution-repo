@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0212-word-search-ii](https://github.com/suganya1703/leetsolution-repo/tree/master/0212-word-search-ii) |
 | [0217-contains-duplicate](https://github.com/suganya1703/leetsolution-repo/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/suganya1703/leetsolution-repo/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/suganya1703/leetsolution-repo/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/suganya1703/leetsolution-repo/tree/master/0283-move-zeroes) |
 | [0918-maximum-sum-circular-subarray](https://github.com/suganya1703/leetsolution-repo/tree/master/0918-maximum-sum-circular-subarray) |
 | [2256-minimum-average-difference](https://github.com/suganya1703/leetsolution-repo/tree/master/2256-minimum-average-difference) |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/suganya1703/leetsolution-repo/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/suganya1703/leetsolution-repo/tree/master/0268-missing-number) |
 | [2295-replace-elements-in-an-array](https://github.com/suganya1703/leetsolution-repo/tree/master/2295-replace-elements-in-an-array) |
 ## Sorting
 |  |
@@ -46,11 +48,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/suganya1703/leetsolution-repo/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/suganya1703/leetsolution-repo/tree/master/0148-sort-list) |
 | [0217-contains-duplicate](https://github.com/suganya1703/leetsolution-repo/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/suganya1703/leetsolution-repo/tree/master/0268-missing-number) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/suganya1703/leetsolution-repo/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Math
 |  |
 | ------- |
 | [0227-basic-calculator-ii](https://github.com/suganya1703/leetsolution-repo/tree/master/0227-basic-calculator-ii) |
+| [0268-missing-number](https://github.com/suganya1703/leetsolution-repo/tree/master/0268-missing-number) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/suganya1703/leetsolution-repo/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## String
 |  |
@@ -157,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/suganya1703/leetsolution-repo/tree/master/0035-search-insert-position) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/suganya1703/leetsolution-repo/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0268-missing-number](https://github.com/suganya1703/leetsolution-repo/tree/master/0268-missing-number) |
 ## Design
 |  |
 | ------- |
@@ -185,4 +190,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/suganya1703/leetsolution-repo/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/suganya1703/leetsolution-repo/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
