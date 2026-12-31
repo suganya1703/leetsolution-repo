@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/suganya1703/leetsolution-repo/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/suganya1703/leetsolution-repo/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/suganya1703/leetsolution-repo/tree/master/0414-third-maximum-number) |
+| [0560-subarray-sum-equals-k](https://github.com/suganya1703/leetsolution-repo/tree/master/0560-subarray-sum-equals-k) |
 | [0918-maximum-sum-circular-subarray](https://github.com/suganya1703/leetsolution-repo/tree/master/0918-maximum-sum-circular-subarray) |
 | [1004-max-consecutive-ones-iii](https://github.com/suganya1703/leetsolution-repo/tree/master/1004-max-consecutive-ones-iii) |
 | [2256-minimum-average-difference](https://github.com/suganya1703/leetsolution-repo/tree/master/2256-minimum-average-difference) |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/suganya1703/leetsolution-repo/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0217-contains-duplicate](https://github.com/suganya1703/leetsolution-repo/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/suganya1703/leetsolution-repo/tree/master/0268-missing-number) |
+| [0560-subarray-sum-equals-k](https://github.com/suganya1703/leetsolution-repo/tree/master/0560-subarray-sum-equals-k) |
 | [2295-replace-elements-in-an-array](https://github.com/suganya1703/leetsolution-repo/tree/master/2295-replace-elements-in-an-array) |
 ## Sorting
 |  |
@@ -146,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/suganya1703/leetsolution-repo/tree/master/0238-product-of-array-except-self) |
+| [0560-subarray-sum-equals-k](https://github.com/suganya1703/leetsolution-repo/tree/master/0560-subarray-sum-equals-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/suganya1703/leetsolution-repo/tree/master/1004-max-consecutive-ones-iii) |
 | [2256-minimum-average-difference](https://github.com/suganya1703/leetsolution-repo/tree/master/2256-minimum-average-difference) |
 ## Queue
